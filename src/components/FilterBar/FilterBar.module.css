@@ -1,0 +1,28 @@
+.panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space);
+  padding: var(--space);
+  background: white;
+  border-radius: var(--radius);
+  margin-bottom: var(--space);
+}
+.panel label {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 140px;
+  gap: 6px;
+  min-width: 0;
+}
+.panel .check {
+  flex-direction: row;
+  align-items: center;
+}
+.check input {
+  width: auto;
+}
+.panel p {
+  flex-basis: 100%;
+  margin: 0;
+}
